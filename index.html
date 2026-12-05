@@ -1,106 +1,112 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MeridianHerb — Classical Chinese Medicine Courses, Readers, Flashcards & Clinic Materials</title>
-<meta name="description" content="English translations of classical Chinese medical texts — Suwen, Lingshu, and the specialty classics of gynecology, pediatrics, and ophthalmology — as bilingual lecture slides, study handouts, short readers, printable materia medica flashcards, and patient education sheets and wall charts for the clinic, the kitchen wall, and the classroom.">
-<link rel="canonical" href="https://meridianherb.github.io/">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="https://meridianherb.github.io/og.png">
-<meta name="theme-color" content="#16302b">
-<meta property="og:title" content="MeridianHerb — Classical Chinese Medicine Courses">
-<meta property="og:description" content="Bilingual lecture slides and study handouts built from the Suwen, Lingshu, and the classical specialty texts. Translated page by page, notes included.">
-<meta property="og:url" content="https://meridianherb.github.io/">
-<meta property="og:image" content="https://meridianherb.github.io/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://meridianherb.github.io/og.png">
-<style>
-  :root {
-    --ink: #241f1c;
-    --paper: #faf6ef;
-    --card: #ffffff;
-    --accent: #9d3b1f;
-    --muted: #6b6258;
-    --line: #e6ddd0;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: linear-gradient(180deg, #fdf2e0 0%, var(--paper) 420px); color: var(--ink);
-         font: 16px/1.65 Georgia, "Times New Roman", "Songti SC", serif; }
-  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 28px 0 0; border-top: 5px solid;
-            border-image: linear-gradient(90deg, #d98a3d, #9d3b1f 55%, #7a2d17) 1; }
-  .mark { font-size: 20px; letter-spacing: .12em; font-weight: bold; }
-  .mark span { color: var(--accent); }
-  .tagline { color: var(--muted); font-size: 14px; margin-top: 2px; }
-  .hero { padding: 72px 0 48px; max-width: 760px; }
-  .hero h1 { font-size: 42px; line-height: 1.2; font-weight: normal; }
-  .hero h1 em { color: var(--accent); font-style: normal; }
-  .hero p { margin-top: 20px; font-size: 18px; color: var(--muted); }
-  .rule { border: none; border-top: 1px solid var(--line); margin: 8px 0 48px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .hero h1 { font-size: 32px; } }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
-           overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
-  .card:hover { transform: translateY(-3px); border-color: #e3b28f;
-                 box-shadow: 0 10px 28px rgba(157,59,31,.14); }
-  .card img { width: 100%; display: block; border-bottom: 1px solid var(--line); }
-  .card-body { padding: 20px 22px 24px; }
-  .kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
-             color: #c96f2f; margin-bottom: 6px; }
-  .card h2 { font-size: 24px; font-weight: normal; margin-bottom: 10px; }
-  .desc { color: var(--muted); font-size: 15px; }
-  .meta { margin: 14px 0 16px; font-size: 14px; color: var(--ink); }
-  .sub { margin: -6px 0 16px; font-size: 13.5px; color: var(--muted); }
-  .sub a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
-  .sub a:hover { border-bottom-color: var(--accent); }
-  .btn { display: inline-block; padding: 9px 18px; border: 1px solid var(--accent);
-          border-radius: 999px; color: var(--accent); text-decoration: none; font-size: 14px;
-          transition: background .15s ease, color .15s ease; }
-  .btn:hover { background: var(--accent); color: #fff; }
-  .starter { background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent);
-              border-radius: 6px; padding: 18px 22px; margin: 0 0 40px; }
-  .starter p { color: var(--muted); font-size: 15.5px; line-height: 1.6; }
-  .readers { list-style: none; margin-top: 10px; display: grid;
-              grid-template-columns: 1fr 1fr; gap: 0 30px; }
-  @media (max-width: 720px) { .readers { grid-template-columns: 1fr; } }
-  .readers li { display: flex; justify-content: space-between; align-items: baseline;
-                 gap: 12px; padding: 7px 0; border-bottom: 1px dotted var(--line); font-size: 15px; }
-  .readers a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
-  .readers a:hover { border-bottom-color: var(--accent); color: var(--accent); }
-  .readers span { color: var(--muted); font-size: 13.5px; white-space: nowrap; }
-  .starter strong { color: var(--ink); font-weight: normal; }
-  .starter a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
-  .method { padding: 56px 0 64px; max-width: 720px; }  .method h3 { font-size: 22px; font-weight: normal; margin-bottom: 12px; }
-  .method p { color: var(--muted); }
-  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted);
-            font-size: 13px; }
-  footer a { color: var(--muted); }
-  html { scroll-behavior: smooth; }
-  .nav { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 26px; font-size: 14.5px; }
-  .nav a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
-  .nav a:hover { border-bottom-color: var(--accent); }
-  [id] { scroll-margin-top: 24px; }
-  .sect { font-size: 26px; font-weight: normal; margin: 56px 0 8px; }
-  .sect::after { content: ""; display: block; width: 72px; height: 3px; margin-top: 10px;
-                  border-radius: 2px; background: linear-gradient(90deg, #d98a3d, #9d3b1f); }
-  .sect-sub { color: var(--muted); font-size: 15px; max-width: 700px; margin-bottom: 26px; }
-  .starter-free { margin-bottom: 18px; }
-  .starter-free a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
-  .starter-free a:hover { border-bottom-color: var(--accent); }
-  .starter-more { margin-top: 16px; }
-  .starter-more a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
-  .starter-more a:hover { border-bottom-color: var(--accent); }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeridianHerb — Classical Chinese Medicine Courses, Readers, Flashcards & Clinic Materials</title>
+<meta name="description" content="English translations of classical Chinese medical texts — Suwen, Lingshu, and the specialty classics of gynecology, pediatrics, and ophthalmology — as bilingual lecture slides, study handouts, short readers, printable materia medica flashcards, and patient education sheets and wall charts for the clinic, the kitchen wall, and the classroom.">
+<link rel="canonical" href="https://meridianherb.github.io/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="https://meridianherb.github.io/og.png">
+<meta name="theme-color" content="#16302b">
+<meta property="og:title" content="MeridianHerb — Classical Chinese Medicine Courses">
+<meta property="og:description" content="Bilingual lecture slides and study handouts built from the Suwen, Lingshu, and the classical specialty texts. Translated page by page, notes included.">
+<meta property="og:url" content="https://meridianherb.github.io/">
+<meta property="og:image" content="https://meridianherb.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://meridianherb.github.io/og.png">
+<style>
+  :root {
+    --ink: #241f1c;
+    --paper: #faf6ef;
+    --card: #ffffff;
+    --accent: #9d3b1f;
+    --muted: #6b6258;
+    --line: #e6ddd0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: linear-gradient(180deg, #fdf2e0 0%, var(--paper) 420px); color: var(--ink);
+         font: 16px/1.65 Georgia, "Times New Roman", "Songti SC", serif; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 28px 0 0; border-top: 5px solid;
+            border-image: linear-gradient(90deg, #d98a3d, #9d3b1f 55%, #7a2d17) 1; }
+  .mark { font-size: 20px; letter-spacing: .12em; font-weight: bold; }
+  .mark span { color: var(--accent); }
+  .tagline { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .hero { padding: 72px 0 48px; max-width: 760px; }
+  .hero h1 { font-size: 42px; line-height: 1.2; font-weight: normal; }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero p { margin-top: 20px; font-size: 18px; color: var(--muted); }
+  .rule { border: none; border-top: 1px solid var(--line); margin: 8px 0 48px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .hero h1 { font-size: 32px; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+           overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
+  .card:hover { transform: translateY(-3px); border-color: #e3b28f;
+                 box-shadow: 0 10px 28px rgba(157,59,31,.14); }
+  .card img { width: 100%; display: block; border-bottom: 1px solid var(--line); }
+  .card-body { padding: 20px 22px 24px; }
+  .kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+             color: #c96f2f; margin-bottom: 6px; }
+  .card h2 { font-size: 24px; font-weight: normal; margin-bottom: 10px; }
+  .desc { color: var(--muted); font-size: 15px; }
+  .meta { margin: 14px 0 16px; font-size: 14px; color: var(--ink); }
+  .sub { margin: -6px 0 16px; font-size: 13.5px; color: var(--muted); }
+  .sub a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .sub a:hover { border-bottom-color: var(--accent); }
+  .btn { display: inline-block; padding: 9px 18px; border: 1px solid var(--accent);
+          border-radius: 999px; color: var(--accent); text-decoration: none; font-size: 14px;
+          transition: background .15s ease, color .15s ease; }
+  .btn:hover { background: var(--accent); color: #fff; }
+  .starter { background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent);
+              border-radius: 6px; padding: 18px 22px; margin: 0 0 40px; }
+  .starter p { color: var(--muted); font-size: 15.5px; line-height: 1.6; }
+  .readers { list-style: none; margin-top: 10px; display: grid;
+              grid-template-columns: 1fr 1fr; gap: 0 30px; }
+  @media (max-width: 720px) { .readers { grid-template-columns: 1fr; } }
+  .readers li { display: flex; justify-content: space-between; align-items: baseline;
+                 gap: 12px; padding: 7px 0; border-bottom: 1px dotted var(--line); font-size: 15px; }
+  .readers a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .readers a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+  .readers span { color: var(--muted); font-size: 13.5px; white-space: nowrap; }
+  .starter strong { color: var(--ink); font-weight: normal; }
+  .starter a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
+  .method { padding: 56px 0 64px; max-width: 720px; }  .method h3 { font-size: 22px; font-weight: normal; margin-bottom: 12px; }
+  .method p { color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted);
+            font-size: 13px; }
+  footer a { color: var(--muted); }
+  html { scroll-behavior: smooth; }
+  .nav { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 26px; font-size: 14.5px; }
+  .nav a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .nav a:hover { border-bottom-color: var(--accent); }
+  [id] { scroll-margin-top: 24px; }
+  .sect { font-size: 26px; font-weight: normal; margin: 56px 0 8px; }
+  .sect::after { content: ""; display: block; width: 72px; height: 3px; margin-top: 10px;
+                  border-radius: 2px; background: linear-gradient(90deg, #d98a3d, #9d3b1f); }
+  .sect-sub { color: var(--muted); font-size: 15px; max-width: 700px; margin-bottom: 26px; }
+  .starter-free { margin-bottom: 18px; }
+  .starter-free a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .starter-free a:hover { border-bottom-color: var(--accent); }
+  .starter-more { margin-top: 16px; }
+  .starter-more a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .starter-more a:hover { border-bottom-color: var(--accent); }
+
+  .hero-cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+  .btn-primary { display: inline-block; padding: 13px 24px; background: var(--accent);
+                 color: #fff; text-decoration: none; border-radius: 999px; font-size: 15px; }
+  .btn-primary:hover { background: #7f2d17; }
+  .hero-cta-note { color: var(--muted); font-size: 14px; }
 
   .hero-cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
   .btn-primary { display: inline-block; padding: 13px 24px; background: var(--accent);
                  color: #fff; text-decoration: none; border-radius: 999px; font-size: 15px; }
   .btn-primary:hover { background: #7f2d17; }
   .hero-cta-note { color: var(--muted); font-size: 14px; }
-</style>
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -124,10 +130,12 @@
             "name": "Patient Education Handouts — 20 A4 sheets",
             "description": "Twenty single-sheet handouts for the acupuncture clinic, with space for your logo and contact details.",
             "url": "https://meridianherb.gumroad.com/l/clinic-patient-education-handouts",
+            "image": "https://meridianherb.github.io/assets/clinic-patient-handouts.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "clinic-patient-education-handouts",
             "offers": {
               "@type": "Offer",
               "price": "29.99",
@@ -145,10 +153,12 @@
             "name": "Food Energetic Temperature wall chart",
             "description": "Bilingual wall chart drawn from the Su Wen, in five print ratios at 300 DPI.",
             "url": "https://meridianherb.gumroad.com/l/tcm-food-temperature-chart",
+            "image": "https://meridianherb.github.io/assets/clinic-wall-charts.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "tcm-food-temperature-chart",
             "offers": {
               "@type": "Offer",
               "price": "6.99",
@@ -166,10 +176,12 @@
             "name": "Auricular Acupuncture wall chart",
             "description": "Bilingual auricular map drawn from the Ling Shu, in five print ratios at 300 DPI.",
             "url": "https://meridianherb.gumroad.com/l/auricular-acupuncture-chart",
+            "image": "https://meridianherb.github.io/assets/clinic-wall-charts.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "auricular-acupuncture-chart",
             "offers": {
               "@type": "Offer",
               "price": "6.99",
@@ -187,10 +199,12 @@
             "name": "Face Diagnosis wall chart",
             "description": "Bilingual facial diagnosis chart, in five print ratios at 300 DPI.",
             "url": "https://meridianherb.gumroad.com/l/tcm-face-diagnosis-chart",
+            "image": "https://meridianherb.github.io/assets/clinic-wall-charts.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "tcm-face-diagnosis-chart",
             "offers": {
               "@type": "Offer",
               "price": "6.99",
@@ -208,10 +222,12 @@
             "name": "Three TCM wall charts bundle",
             "description": "Three matching bilingual wall charts: food energetics, auricular map, and facial diagnosis.",
             "url": "https://meridianherb.gumroad.com/l/tcm-clinic-wall-chart-bundle",
+            "image": "https://meridianherb.github.io/assets/clinic-wall-charts.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "tcm-clinic-wall-chart-bundle",
             "offers": {
               "@type": "Offer",
               "price": "19.99",
@@ -229,10 +245,12 @@
             "name": "Five Teas for Daily Wellness",
             "description": "A free 3-page PDF: five everyday teas from the classical Chinese kitchen. No Chinese required.",
             "url": "https://meridianherb.gumroad.com/l/five-tcm-teas",
+            "image": "https://meridianherb.github.io/assets/og.png",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "five-tcm-teas",
             "offers": {
               "@type": "Offer",
               "price": "0",
@@ -250,10 +268,12 @@
             "name": "Yin, Yang and the Five Phases",
             "description": "A 12-page short reader on the foundational theory of classical Chinese medicine.",
             "url": "https://meridianherb.gumroad.com/l/yin-yang-five-phases",
+            "image": "https://meridianherb.github.io/assets/foundations-suwen-slide.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "yin-yang-five-phases",
             "offers": {
               "@type": "Offer",
               "price": "9.99",
@@ -271,10 +291,12 @@
             "name": "Women's Medicine reader",
             "description": "A 5-page short reader from the classical gynecology specialty.",
             "url": "https://meridianherb.gumroad.com/l/gynecology-reader",
+            "image": "https://meridianherb.github.io/assets/gynecology-seven-year-cycles.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "gynecology-reader",
             "offers": {
               "@type": "Offer",
               "price": "2.99",
@@ -292,10 +314,12 @@
             "name": "Paediatrics reader",
             "description": "A 5-page short reader from the classical paediatrics specialty.",
             "url": "https://meridianherb.gumroad.com/l/paediatrics-reader",
+            "image": "https://meridianherb.github.io/assets/paediatrics-32-day-calendar.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "paediatrics-reader",
             "offers": {
               "@type": "Offer",
               "price": "2.99",
@@ -313,10 +337,12 @@
             "name": "The Five Wheels and Eight Regions",
             "description": "A 5-page short reader on classical ophthalmology.",
             "url": "https://meridianherb.gumroad.com/l/ophthalmology-reader",
+            "image": "https://meridianherb.github.io/assets/ophthalmology-five-wheels.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "ophthalmology-reader",
             "offers": {
               "@type": "Offer",
               "price": "2.99",
@@ -334,10 +360,12 @@
             "name": "TCM Foundations",
             "description": "Twelve lecture decks and twelve handouts built directly from Suwen and Lingshu passages.",
             "url": "https://meridianherb.gumroad.com/l/tcm-foundations-complete",
+            "image": "https://meridianherb.github.io/assets/foundations-suwen-slide.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "tcm-foundations-complete",
             "offers": {
               "@type": "Offer",
               "price": "59.99",
@@ -355,10 +383,12 @@
             "name": "Women's Medicine course",
             "description": "Four lecture decks, four handouts, and a reading guide on the classical gynecology specialty.",
             "url": "https://meridianherb.gumroad.com/l/tcm-gynecology-classic-course",
+            "image": "https://meridianherb.github.io/assets/gynecology-seven-year-cycles.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "tcm-gynecology-classic-course",
             "offers": {
               "@type": "Offer",
               "price": "49.99",
@@ -376,10 +406,12 @@
             "name": "Paediatrics course",
             "description": "Four lecture decks, four handouts, and a reading guide on the classical paediatrics specialty.",
             "url": "https://meridianherb.gumroad.com/l/tcm-paediatrics-classic-course",
+            "image": "https://meridianherb.github.io/assets/paediatrics-32-day-calendar.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "tcm-paediatrics-classic-course",
             "offers": {
               "@type": "Offer",
               "price": "49.99",
@@ -397,10 +429,12 @@
             "name": "Ophthalmology course",
             "description": "Four lecture decks, four handouts, and a reading guide on the classical eye specialty.",
             "url": "https://meridianherb.gumroad.com/l/secret-eye-classic-course",
+            "image": "https://meridianherb.github.io/assets/ophthalmology-five-wheels.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "secret-eye-classic-course",
             "offers": {
               "@type": "Offer",
               "price": "49.99",
@@ -418,10 +452,12 @@
             "name": "Herbal Atlas Flashcards",
             "description": "205 print-ready flashcards: 150 plants, 30 minerals, and 25 animal substances, with a colour plate on the front.",
             "url": "https://meridianherb.gumroad.com/l/herbal-flashcards-complete",
+            "image": "https://meridianherb.github.io/assets/herbal-atlas-flashcards.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "herbal-flashcards-complete",
             "offers": {
               "@type": "Offer",
               "price": "24.99",
@@ -439,10 +475,12 @@
             "name": "Meridian Clock & Acupoint Kit",
             "description": "A twelve-hour channel clock wall chart with 108 acupoint flashcards and a one-page quick reference.",
             "url": "https://meridianherb.gumroad.com/l/meridian-clock-acupoint-kit",
+            "image": "https://meridianherb.github.io/assets/meridian-clock-kit.jpg",
             "brand": {
               "@type": "Brand",
               "name": "MeridianHerb"
             },
+            "sku": "meridian-clock-acupoint-kit",
             "offers": {
               "@type": "Offer",
               "price": "19.99",
@@ -456,198 +494,204 @@
     }
   ]
 }
-</script>
+</script>
+
+<!-- ANALYTICS: GA4 measurement ID G-FLBZ60HCDR -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FLBZ60HCDR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FLBZ60HCDR');
+</script>
+<script>
+/* Carry UTM parameters from this page through to every Gumroad link,
+   so a Reddit comment can be attributed all the way to a sale. */
+(function () {
+  var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  var incoming = new URLSearchParams(window.location.search);
+  var carried = {};
+  keys.forEach(function (k) { if (incoming.get(k)) carried[k] = incoming.get(k); });
+  document.querySelectorAll('a[href*="gumroad.com"]').forEach(function (a) {
+    try {
+      var u = new URL(a.href);
+      Object.keys(carried).forEach(function (k) { u.searchParams.set(k, carried[k]); });
+      if (!u.searchParams.get('utm_content')) {
+        u.searchParams.set('utm_content', u.pathname.split('/').pop() || 'store');
+      }
+      a.href = u.toString();
+    } catch (e) {}
+  });
+})();
+</script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="mark">MERIDIAN<span>HERB</span></div>
+      <div class="tagline">Classical Chinese medical texts, translated page by page</div>
+      <nav class="nav">
+        <a href="#clinic">For the clinic</a>
+        <a href="#wellness">For everyday wellness</a>
+        <a href="food-therapy.html">Winter soups</a>
+        <a href="#courses">Courses &amp; flashcards</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Read the classics the way their authors wrote them — <em>in Chinese, with English beside it.</em></h1>
+      <p>I translate classical Chinese medical texts: the Suwen and Lingshu, plus the specialty
+      classics of gynecology, pediatrics, and ophthalmology. The translations become bilingual
+      lecture slides and study handouts — original passages kept verbatim, side notes explaining
+      what the terms mean and where the texts disagree with each other. And if you are not here
+      for the classics at all, skip ahead: the wall charts and short readers below work just as
+      well in a kitchen as in a classroom.</p>
+    
+      <div class="hero-cta">
+        <a class="btn-primary" href="https://meridianherb.gumroad.com/l/five-tcm-teas">Get the free 3-page PDF — Five Teas for Daily Wellness</a>
+        <span class="hero-cta-note">No Chinese required. No course required.</span>
+      </div>
 
-<!-- ANALYTICS: GA4 measurement ID G-FLBZ60HCDR -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FLBZ60HCDR"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-FLBZ60HCDR');
-</script>
-<script>
-/* Carry UTM parameters from this page through to every Gumroad link,
-   so a Reddit comment can be attributed all the way to a sale. */
-(function () {
-  var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
-  var incoming = new URLSearchParams(window.location.search);
-  var carried = {};
-  keys.forEach(function (k) { if (incoming.get(k)) carried[k] = incoming.get(k); });
-  document.querySelectorAll('a[href*="gumroad.com"]').forEach(function (a) {
-    try {
-      var u = new URL(a.href);
-      Object.keys(carried).forEach(function (k) { u.searchParams.set(k, carried[k]); });
-      if (!u.searchParams.get('utm_content')) {
-        u.searchParams.set('utm_content', u.pathname.split('/').pop() || 'store');
-      }
-      a.href = u.toString();
-    } catch (e) {}
-  });
-})();
-</script>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <div class="mark">MERIDIAN<span>HERB</span></div>
-      <div class="tagline">Classical Chinese medical texts, translated page by page</div>
-      <nav class="nav">
-        <a href="#clinic">For the clinic</a>
-        <a href="#wellness">For everyday wellness</a>
-        <a href="#courses">Courses &amp; flashcards</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="hero">
-      <h1>Read the classics the way their authors wrote them — <em>in Chinese, with English beside it.</em></h1>
-      <p>I translate classical Chinese medical texts: the Suwen and Lingshu, plus the specialty
-      classics of gynecology, pediatrics, and ophthalmology. The translations become bilingual
-      lecture slides and study handouts — original passages kept verbatim, side notes explaining
-      what the terms mean and where the texts disagree with each other. And if you are not here
-      for the classics at all, skip ahead: the wall charts and short readers below work just as
-      well in a kitchen as in a classroom.</p>
-    
       <div class="hero-cta">
         <a class="btn-primary" href="https://meridianherb.gumroad.com/l/five-tcm-teas">Get the free 3-page PDF — Five Teas for Daily Wellness</a>
         <span class="hero-cta-note">No Chinese required. No course required.</span>
       </div>
-</section>
-
-    <hr class="rule">
-
-    <h2 class="sect" id="clinic">For the clinic</h2>
-    <p class="sect-sub">Patient education sheets and bilingual wall charts for the treatment room — print-ready, with space left for your logo and contact details.</p>
-    <section class="grid">
-      <article class="card">
-        <img src="assets/clinic-patient-handouts.jpg" alt="Two printable patient education handouts from the clinic pack" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">Clinic edition</p>
-          <h2>Patient Education Handouts</h2>
-          <p class="desc">Twenty single-sheet handouts for the acupuncture clinic: low back pain, insomnia, migraine, menstrual pain, menopause and sixteen more. Each A4 page gives the reading in plain English, the first visit and follow-ups, and three or four things the patient can do between visits. The top right is left free for your logo, and the foot takes your name, phone and QR code.</p>
-          <p class="meta">20 sheets · A4 · $29.99</p>
-          <p class="sub">Print at 100%, colour or greyscale. A how-to page and a single-practice licence are included.</p>
-          <a class="btn" href="https://meridianherb.gumroad.com/l/clinic-patient-education-handouts" rel="noopener">See the handouts</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/clinic-wall-charts.jpg" alt="Three bilingual wall charts: food energetics, auricular map, facial diagnosis" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">3 wall charts</p>
-          <h2>Food · Ear · Face Charts</h2>
-          <p class="desc">Three matching bilingual wall charts for the clinic or classroom, drawn in one visual language: food energetic temperature from the Su Wen, the auricular map from the Ling Shu, and the facial diagnosis chart. Each ships in five print ratios at 300 DPI.</p>
-          <p class="meta">3 charts, 5 ratios each · $19.99</p>
-          <p class="sub">Also sold individually — <a href="https://meridianherb.gumroad.com/l/tcm-food-temperature-chart">Food Energetic Temperature</a> · <a href="https://meridianherb.gumroad.com/l/auricular-acupuncture-chart">Auricular Acupuncture</a> · <a href="https://meridianherb.gumroad.com/l/tcm-face-diagnosis-chart">Face Diagnosis</a> · $6.99 each.</p>
-          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-clinic-wall-chart-bundle" rel="noopener">See the three charts</a>
-        </div>
-      </article>
-    </section>
-
-    <h2 class="sect" id="wellness">For everyday wellness</h2>
-    <p class="sect-sub">No Chinese required, no course required. Short readers you can finish in one sitting, and charts that have hung in more kitchens than clinics.</p>
-    <section class="starter">
-      <p class="starter-free"><strong>Start free</strong> — <a href="https://meridianherb.gumroad.com/l/five-tcm-teas">Five Teas for Daily Wellness</a>,
-      a 3-page PDF: five everyday teas from the classical Chinese kitchen, no Chinese required.</p>
-      <ul class="readers">
-        <li><a href="https://meridianherb.gumroad.com/l/yin-yang-five-phases">Yin, Yang and the Five Phases</a><span>12 pages · $9.99</span></li>
-        <li><a href="https://meridianherb.gumroad.com/l/gynecology-reader">Women's Medicine</a><span>5 pages · $2.99</span></li>
-        <li><a href="https://meridianherb.gumroad.com/l/paediatrics-reader">Paediatrics</a><span>5 pages · $2.99</span></li>
-        <li><a href="https://meridianherb.gumroad.com/l/ophthalmology-reader">The Five Wheels and Eight Regions</a><span>5 pages · $2.99</span></li>
-      </ul>
-      <p class="starter-more">The bilingual wall charts work outside the classroom too — the
-      <a href="https://meridianherb.gumroad.com/l/tcm-food-temperature-chart">food energetic temperature chart</a>
-      in particular was drawn as much for the kitchen wall as for the clinic. Three charts at
-      $6.99 each, or the full <a href="https://meridianherb.gumroad.com/l/tcm-clinic-wall-chart-bundle">clinic bundle</a> at $19.99.</p>
-    </section>
-
-    <h2 class="sect" id="courses">Courses &amp; flashcards</h2>
-    <p class="sect-sub">Bilingual lecture decks and study tools built from the Suwen, Lingshu and the specialty classics — for students, teachers, and the simply curious.</p>
-    <section class="grid">
-      <article class="card">
-        <img src="assets/foundations-suwen-slide.jpg" alt="Foundations lecture slide: Suwen passage on the five flavors" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">12-lecture course</p>
-          <h2>TCM Foundations</h2>
-          <p class="desc">The complete ground-floor series: yin-yang, zang-fu organs, meridians, the four examinations, pattern identification, herbal foundations, and formula theory — every slide built directly from Suwen and Lingshu passages, with the classical Chinese kept alongside the English.</p>
-          <p class="meta">12 lecture decks + 12 handouts · $59.99</p>
-          
-          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-foundations-complete" rel="noopener">View the full course</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/gynecology-seven-year-cycles.jpg" alt="Gynecology lecture slide: the seven-year cycles chart" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">4-lecture course</p>
-          <h2>Women's Medicine</h2>
-          <p class="desc">The classical specialty as it actually formed: the Suwen's seven-year cycles, tiangui, the chong-ren-du-dai vessels, and the Song dynasty texts that built a discipline on them — Chen Ziming's 1237 manual, Fu Qingzhu, Ji Yin Gang Mu.</p>
-          <p class="meta">4 lecture decks + 4 handouts + reading guide · $49.99</p>
-          
-          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-gynecology-classic-course" rel="noopener">View the full course</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/paediatrics-32-day-calendar.jpg" alt="Paediatrics lecture slide: the 32-day transformation calendar" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">4-lecture course</p>
-          <h2>Paediatrics</h2>
-          <p class="desc">Song dynasty pediatrics insisted children are not small adults — then argued about what they actually are. The Lu Xijing's pure-yang child, Qian Yi's tender organs, the 32-day transformation calendar, eruptive fevers, convulsions, and the five-deficiency wasting patterns.</p>
-          <p class="meta">4 lecture decks + 4 handouts + reading guide · $49.99</p>
-          
-          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-paediatrics-classic-course" rel="noopener">View the full course</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/ophthalmology-five-wheels.jpg" alt="Ophthalmology lecture slide: five wheels and modern anatomy table" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">4-lecture course</p>
-          <h2>Ophthalmology</h2>
-          <p class="desc">From the Mi Chuan Yan Ke Long Mu Lun, a Tang-dynasty eye manual that survives in rhymed songs: the five wheels and eight grilles, gold-needle cataract extraction, 72 named outer eye disorders, and the classical instrument set — cross-checked against the Qing court's eye manual.</p>
-          <p class="meta">4 lecture decks + 4 handouts + reading guide · $49.99</p>
-          
-          <a class="btn" href="https://meridianherb.gumroad.com/l/secret-eye-classic-course" rel="noopener">View the full course</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/herbal-atlas-flashcards.jpg" alt="Herbal Atlas flashcards: ginseng, amber and oyster shell cards" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">205 flashcards</p>
-          <h2>Herbal Atlas Flashcards</h2>
-          <p class="desc">The classical materia medica as cards: 150 plants, 30 minerals and 25 animal substances. A colour plate on the front; on the back the Chinese name, Latin binomial, nature and flavour, meridians entered, key actions and a line from the Zheng Lei Ben Cao. Print-ready A4, six cards a sheet, mirrored backs for double-sided printing.</p>
-          <p class="meta">205 cards in three volumes · $24.99</p>
-          <p class="sub">Also sold as single volumes — 150 plants · 30 minerals · 25 animal substances · $9.99 each. Published separately in the <a href="https://meridianherb.gumroad.com">store</a>.</p>
-          <a class="btn" href="https://meridianherb.gumroad.com/l/herbal-flashcards-complete" rel="noopener">See the complete set</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/meridian-clock-kit.jpg" alt="Meridian clock poster with acupoint flashcards" loading="lazy">
-        <div class="card-body">
-          <p class="kicker">Study kit</p>
-          <h2>Meridian Clock & Acupoint Kit</h2>
-          <p class="desc">The twelve-hour channel clock as one wall chart — branch, twenty-four hour window, channel in Chinese and English, and the source point that opens at that hour — with 108 acupoint flashcards and a one-page quick reference. Seven print sizes, 300 DPI.</p>
-          <p class="meta">Poster in 7 sizes + 108 cards + quick reference · $19.99</p>
-          
-          <a class="btn" href="https://meridianherb.gumroad.com/l/meridian-clock-acupoint-kit" rel="noopener">View the full course</a>
-        </div>
-      </article>
-    </section>
-
-    <section class="method">
-      <h3>Why the originals stay on the page</h3>
-      <p>Several of these books teach through rhymed songs — lines a working physician was meant
-      to memorize. Translating the songs flat loses the thing that made them work, so the slides
-      keep the Chinese, give a line-by-line English rendering, and add notes on the commentary
-      tradition behind each passage. The source texts are in the public domain; the translations,
-      notes, and layout are my own work. Everything ships as PDF, ready for reading or printing.</p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      MeridianHerb · English translations of public-domain classical texts · Prices in USD ·
-      Store: <a href="https://meridianherb.gumroad.com" rel="noopener">meridianherb.gumroad.com</a>
-    </div>
-  </footer>
-</body>
-</html>
+</section>
+
+    <hr class="rule">
+
+    <h2 class="sect" id="clinic">For the clinic</h2>
+    <p class="sect-sub">Patient education sheets and bilingual wall charts for the treatment room — print-ready, with space left for your logo and contact details.</p>
+    <section class="grid">
+      <article class="card">
+        <img src="assets/clinic-patient-handouts.jpg" alt="Two printable patient education handouts from the clinic pack" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">Clinic edition</p>
+          <h2>Patient Education Handouts</h2>
+          <p class="desc">Twenty single-sheet handouts for the acupuncture clinic: low back pain, insomnia, migraine, menstrual pain, menopause and sixteen more. Each A4 page gives the reading in plain English, the first visit and follow-ups, and three or four things the patient can do between visits. The top right is left free for your logo, and the foot takes your name, phone and QR code.</p>
+          <p class="meta">20 sheets · A4 · $29.99</p>
+          <p class="sub">Print at 100%, colour or greyscale. A how-to page and a single-practice licence are included.</p>
+          <a class="btn" href="https://meridianherb.gumroad.com/l/clinic-patient-education-handouts" rel="noopener">See the handouts</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/clinic-wall-charts.jpg" alt="Three bilingual wall charts: food energetics, auricular map, facial diagnosis" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">3 wall charts</p>
+          <h2>Food · Ear · Face Charts</h2>
+          <p class="desc">Three matching bilingual wall charts for the clinic or classroom, drawn in one visual language: food energetic temperature from the Su Wen, the auricular map from the Ling Shu, and the facial diagnosis chart. Each ships in five print ratios at 300 DPI.</p>
+          <p class="meta">3 charts, 5 ratios each · $19.99</p>
+          <p class="sub">Also sold individually — <a href="https://meridianherb.gumroad.com/l/tcm-food-temperature-chart">Food Energetic Temperature</a> · <a href="https://meridianherb.gumroad.com/l/auricular-acupuncture-chart">Auricular Acupuncture</a> · <a href="https://meridianherb.gumroad.com/l/tcm-face-diagnosis-chart">Face Diagnosis</a> · $6.99 each.</p>
+          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-clinic-wall-chart-bundle" rel="noopener">See the three charts</a>
+        </div>
+      </article>
+    </section>
+
+    <h2 class="sect" id="wellness">For everyday wellness</h2>
+    <p class="sect-sub">No Chinese required, no course required. Short readers you can finish in one sitting, and charts that have hung in more kitchens than clinics.</p>
+    <section class="starter">
+      <p class="starter-free"><strong>Start free</strong> — <a href="https://meridianherb.gumroad.com/l/five-tcm-teas">Five Teas for Daily Wellness</a>,
+      a 3-page PDF: five everyday teas from the classical Chinese kitchen, no Chinese required.</p>
+      <ul class="readers">
+        <li><a href="https://meridianherb.gumroad.com/l/yin-yang-five-phases">Yin, Yang and the Five Phases</a><span>12 pages · $9.99</span></li>
+        <li><a href="https://meridianherb.gumroad.com/l/gynecology-reader">Women's Medicine</a><span>5 pages · $2.99</span></li>
+        <li><a href="https://meridianherb.gumroad.com/l/paediatrics-reader">Paediatrics</a><span>5 pages · $2.99</span></li>
+        <li><a href="https://meridianherb.gumroad.com/l/ophthalmology-reader">The Five Wheels and Eight Regions</a><span>5 pages · $2.99</span></li>
+      </ul>
+      <p class="starter-more">The bilingual wall charts work outside the classroom too — the
+      <a href="https://meridianherb.gumroad.com/l/tcm-food-temperature-chart">food energetic temperature chart</a>
+      in particular was drawn as much for the kitchen wall as for the clinic. Three charts at
+      $6.99 each, or the full <a href="https://meridianherb.gumroad.com/l/tcm-clinic-wall-chart-bundle">clinic bundle</a> at $19.99.</p>
+    </section>
+
+    <h2 class="sect" id="courses">Courses &amp; flashcards</h2>
+    <p class="sect-sub">Bilingual lecture decks and study tools built from the Suwen, Lingshu and the specialty classics — for students, teachers, and the simply curious.</p>
+    <section class="grid">
+      <article class="card">
+        <img src="assets/foundations-suwen-slide.jpg" alt="Foundations lecture slide: Suwen passage on the five flavors" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">12-lecture course</p>
+          <h2>TCM Foundations</h2>
+          <p class="desc">The complete ground-floor series: yin-yang, zang-fu organs, meridians, the four examinations, pattern identification, herbal foundations, and formula theory — every slide built directly from Suwen and Lingshu passages, with the classical Chinese kept alongside the English.</p>
+          <p class="meta">12 lecture decks + 12 handouts · $59.99</p>
+          
+          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-foundations-complete" rel="noopener">View the full course</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/gynecology-seven-year-cycles.jpg" alt="Gynecology lecture slide: the seven-year cycles chart" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">4-lecture course</p>
+          <h2>Women's Medicine</h2>
+          <p class="desc">The classical specialty as it actually formed: the Suwen's seven-year cycles, tiangui, the chong-ren-du-dai vessels, and the Song dynasty texts that built a discipline on them — Chen Ziming's 1237 manual, Fu Qingzhu, Ji Yin Gang Mu.</p>
+          <p class="meta">4 lecture decks + 4 handouts + reading guide · $49.99</p>
+          
+          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-gynecology-classic-course" rel="noopener">View the full course</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/paediatrics-32-day-calendar.jpg" alt="Paediatrics lecture slide: the 32-day transformation calendar" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">4-lecture course</p>
+          <h2>Paediatrics</h2>
+          <p class="desc">Song dynasty pediatrics insisted children are not small adults — then argued about what they actually are. The Lu Xijing's pure-yang child, Qian Yi's tender organs, the 32-day transformation calendar, eruptive fevers, convulsions, and the five-deficiency wasting patterns.</p>
+          <p class="meta">4 lecture decks + 4 handouts + reading guide · $49.99</p>
+          
+          <a class="btn" href="https://meridianherb.gumroad.com/l/tcm-paediatrics-classic-course" rel="noopener">View the full course</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/ophthalmology-five-wheels.jpg" alt="Ophthalmology lecture slide: five wheels and modern anatomy table" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">4-lecture course</p>
+          <h2>Ophthalmology</h2>
+          <p class="desc">From the Mi Chuan Yan Ke Long Mu Lun, a Tang-dynasty eye manual that survives in rhymed songs: the five wheels and eight grilles, gold-needle cataract extraction, 72 named outer eye disorders, and the classical instrument set — cross-checked against the Qing court's eye manual.</p>
+          <p class="meta">4 lecture decks + 4 handouts + reading guide · $49.99</p>
+          
+          <a class="btn" href="https://meridianherb.gumroad.com/l/secret-eye-classic-course" rel="noopener">View the full course</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/herbal-atlas-flashcards.jpg" alt="Herbal Atlas flashcards: ginseng, amber and oyster shell cards" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">205 flashcards</p>
+          <h2>Herbal Atlas Flashcards</h2>
+          <p class="desc">The classical materia medica as cards: 150 plants, 30 minerals and 25 animal substances. A colour plate on the front; on the back the Chinese name, Latin binomial, nature and flavour, meridians entered, key actions and a line from the Zheng Lei Ben Cao. Print-ready A4, six cards a sheet, mirrored backs for double-sided printing.</p>
+          <p class="meta">205 cards in three volumes · $24.99</p>
+          <p class="sub">Also sold as single volumes — 150 plants · 30 minerals · 25 animal substances · $9.99 each. Published separately in the <a href="https://meridianherb.gumroad.com">store</a>.</p>
+          <a class="btn" href="https://meridianherb.gumroad.com/l/herbal-flashcards-complete" rel="noopener">See the complete set</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/meridian-clock-kit.jpg" alt="Meridian clock poster with acupoint flashcards" loading="lazy">
+        <div class="card-body">
+          <p class="kicker">Study kit</p>
+          <h2>Meridian Clock & Acupoint Kit</h2>
+          <p class="desc">The twelve-hour channel clock as one wall chart — branch, twenty-four hour window, channel in Chinese and English, and the source point that opens at that hour — with 108 acupoint flashcards and a one-page quick reference. Seven print sizes, 300 DPI.</p>
+          <p class="meta">Poster in 7 sizes + 108 cards + quick reference · $19.99</p>
+          
+          <a class="btn" href="https://meridianherb.gumroad.com/l/meridian-clock-acupoint-kit" rel="noopener">View the full course</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="method">
+      <h3>Why the originals stay on the page</h3>
+      <p>Several of these books teach through rhymed songs — lines a working physician was meant
+      to memorize. Translating the songs flat loses the thing that made them work, so the slides
+      keep the Chinese, give a line-by-line English rendering, and add notes on the commentary
+      tradition behind each passage. The source texts are in the public domain; the translations,
+      notes, and layout are my own work. Everything ships as PDF, ready for reading or printing.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      MeridianHerb · English translations of public-domain classical texts · Prices in USD ·
+      Store: <a href="https://meridianherb.gumroad.com" rel="noopener">meridianherb.gumroad.com</a>
+    </div>
+  </footer>
+</body>
+</html>
