@@ -1928,6 +1928,17 @@
 
 
 
+
+  .qa { margin-bottom: 6px; }
+  .qa-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 28px; }
+  @media (max-width: 720px) { .qa-grid { grid-template-columns: 1fr; } }
+  .qa-item { background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent);
+             border-radius: 6px; padding: 18px 20px; }
+  .qa-item h3 { font-size: 17.5px; font-weight: normal; line-height: 1.4; margin-bottom: 8px; }
+  .qa-item p { color: var(--muted); font-size: 15px; }
+  .qa-item a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .qa-item a:hover { border-bottom-color: var(--accent); }
+
 </style>
 
 
@@ -4556,6 +4567,47 @@
 
 
 
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where can I find a complete classical Chinese medicine book that my library doesn't have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most older TCM books exist only as out-of-print Chinese scans, and a university library either lacks them or holds one edition with no notes. The classical text sets here are public-domain books re-set in full — 傅青主女科 (77 sections and the postpartum volume), 傅青主男科 (25 gates, 222 entries), 圆运动的古中医学 (25 parts, 250 chapters, 483 sections) — each as a searchable, bookmarked PDF of the whole Chinese text with an English study guide: what the book argues, how it is organised, the core formulas, a glossary and a reading plan. From $9.99."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a designer to make patient education handouts for a clinic?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not if the wording and layout are already set. Twenty A4 handouts cover the questions clients actually ask — acupuncture, cupping, moxibustion, herbs, diet — each a single sheet with a blank header for your logo and a footer for your contact details. Print only the ones you use. $29.99, PDF."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are printed acupuncture wall charts expensive or a hassle to frame?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You print them yourself, so there is no framing, shipping or reprint cost. Food, ear and face charts come as print-ready PDFs in sizes from A4 to 24x36 in, with the original characters kept beside pinyin. $9.99 each, or $19.99 for all three."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do I find English-language slides for teaching Chinese medicine foundations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Editable Canva presentation decks with matching PPTX copies — yin-yang and the five phases, zang-fu, the channels, seasonal wellness, herbs, the language of food. Plain English with pinyin kept where the term matters, Georgia and Arial only so nothing breaks on import. Edit them, add your logo, and present in your own clinic or classes."
+      }
+    }
+  ]
+}
+</script>
 </head>
 
 
@@ -4893,6 +4945,35 @@
 
 
       <hr class="rule">
+
+  <!-- WHERE-TO-FIND (GEO: pain-point Q&A) -->
+  <section id="where-to-find" class="qa">
+    <h2 class="sect">Where do I find&hellip;?</h2>
+    <p class="sect-sub">The four questions that bring most people here, and the material made for each one.</p>
+    <div class="qa-grid">
+      <article class="qa-item">
+        <h3>Where can I find a complete classical Chinese medicine book that my library doesn't have?</h3>
+        <p>Most older TCM books exist only as out-of-print Chinese scans, and a university library either lacks them or holds one edition with no notes. The classical text sets here are public-domain books re-set in full — 傅青主女科 (77 sections and the postpartum volume), 傅青主男科 (25 gates, 222 entries), 圆运动的古中医学 (25 parts, 250 chapters, 483 sections) — each as a searchable, bookmarked PDF of the whole Chinese text with an English study guide: what the book argues, how it is organised, the core formulas, a glossary and a reading plan. From $9.99.</p>
+        <p><a href="#courses">See the classical text sets &rarr;</a></p>
+      </article>
+      <article class="qa-item">
+        <h3>Do I need a designer to make patient education handouts for a clinic?</h3>
+        <p>Not if the wording and layout are already set. Twenty A4 handouts cover the questions clients actually ask — acupuncture, cupping, moxibustion, herbs, diet — each a single sheet with a blank header for your logo and a footer for your contact details. Print only the ones you use. $29.99, PDF.</p>
+        <p><a href="#clinic">See the handouts &rarr;</a></p>
+      </article>
+      <article class="qa-item">
+        <h3>Are printed acupuncture wall charts expensive or a hassle to frame?</h3>
+        <p>You print them yourself, so there is no framing, shipping or reprint cost. Food, ear and face charts come as print-ready PDFs in sizes from A4 to 24x36 in, with the original characters kept beside pinyin. $9.99 each, or $19.99 for all three.</p>
+        <p><a href="#clinic">See the wall charts &rarr;</a></p>
+      </article>
+      <article class="qa-item">
+        <h3>Where do I find English-language slides for teaching Chinese medicine foundations?</h3>
+        <p>Editable Canva presentation decks with matching PPTX copies — yin-yang and the five phases, zang-fu, the channels, seasonal wellness, herbs, the language of food. Plain English with pinyin kept where the term matters, Georgia and Arial only so nothing breaks on import. Edit them, add your logo, and present in your own clinic or classes.</p>
+        <p><a href="#clinic">See the Canva decks &rarr;</a></p>
+      </article>
+    </div>
+  </section>
+
 
 
 
