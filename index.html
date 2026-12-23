@@ -1939,6 +1939,17 @@
   .qa-item a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
   .qa-item a:hover { border-bottom-color: var(--accent); }
 
+
+  .ovwrap { overflow-x: auto; margin: 6px 0 8px; }
+  .ov { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14px; }
+  .ov th { background: #1E3A2B; color: #fff; text-align: left; font-weight: normal;
+           padding: 9px 10px; font-size: 13.5px; }
+  .ov td { border-bottom: 1px solid var(--line); padding: 8px 10px; vertical-align: top; color: var(--muted); }
+  .ov td.n { color: var(--ink); }
+  .ov tr:nth-child(even) td { background: #fffdf7; }
+  .ov a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .ov a:hover { border-bottom-color: var(--accent); }
+
 </style>
 
 
@@ -3562,6 +3573,37 @@
 
 
 
+
+  
+  <!-- OVERVIEW TABLE (GEO: extractable table of everything on the site) -->
+  <section id="overview">
+    <h2 class="sect">Everything here, in one table</h2>
+    <p class="sect-sub">Seventeen materials, their size, language and price. Prices in USD; every item is a digital download.</p>
+    <div class="ovwrap">
+      <table class="ov">
+        <thead><tr><th>Material</th><th>What you get</th><th>Language</th><th>Price</th><th>Best for</th></tr></thead>
+        <tbody>
+        <tr><td class="n">Patient Education Handouts</td><td><a href='https://meridianherb.gumroad.com/l/clinic-patient-education-handouts'>20 A4 sheets</a></td><td>English</td><td class="n">$29.99</td><td>Acupuncture & TCM clinics</td></tr>
+        <tr><td class="n">Food · Ear · Face wall charts</td><td><a href='https://meridianherb.gumroad.com/l/tcm-clinic-wall-chart-bundle'>3 charts, 5 print ratios</a></td><td>Bilingual</td><td class="n">$19.99 set<br>$6.99 each</td><td>Treatment room, classroom</td></tr>
+        <tr><td class="n">Spring Wellness — Free Deck</td><td><a href='https://meridianherb.gumroad.com/l/spring-wellness-free'>21 editable Canva slides</a></td><td>English + pinyin</td><td class="n">Free</td><td>A first clinic talk</td></tr>
+        <tr><td class="n">Seasonal Wellness Collection</td><td><a href='https://meridianherb.gumroad.com/l/seasonal-wellness-collection'>4 decks, 69 slides</a></td><td>English + pinyin</td><td class="n">$59</td><td>Practices & studios</td></tr>
+        <tr><td class="n">Chinese Herbs Collection</td><td><a href='https://meridianherb.gumroad.com/l/chinese-herbs-collection'>12 decks, 216 slides</a></td><td>English + pinyin</td><td class="n">$89</td><td>Teachers, herbalists</td></tr>
+        <tr><td class="n">TCM Culture &amp; Intro</td><td><a href='https://meridianherb.gumroad.com/l/tcm-culture-intro'>5 decks, 90 slides</a></td><td>English + pinyin</td><td class="n">$59</td><td>Introductory talks</td></tr>
+        <tr><td class="n">Diet &amp; Healthy Ageing</td><td><a href='https://meridianherb.gumroad.com/l/diet-healthy-ageing'>4 decks, 72 slides</a></td><td>English + pinyin</td><td class="n">$49</td><td>Wellness classes</td></tr>
+        <tr><td class="n">TCM Foundations</td><td><a href='https://meridianherb.gumroad.com/l/tcm-foundations-complete'>12 lecture decks + handouts</a></td><td>English, Chinese source text</td><td class="n">$59.99</td><td>A full term of foundations</td></tr>
+        <tr><td class="n">Women's Medicine course</td><td><a href='https://meridianherb.gumroad.com/l/tcm-gynecology-classic-course'>4 decks + handouts + reading guide</a></td><td>English, Chinese source text</td><td class="n">$49.99</td><td>Specialty teaching</td></tr>
+        <tr><td class="n">Paediatrics course</td><td><a href='https://meridianherb.gumroad.com/l/tcm-paediatrics-classic-course'>4 decks + handouts + reading guide</a></td><td>English, Chinese source text</td><td class="n">$49.99</td><td>Specialty teaching</td></tr>
+        <tr><td class="n">Ophthalmology course</td><td><a href='https://meridianherb.gumroad.com/l/secret-eye-classic-course'>4 decks + handouts + reading guide</a></td><td>English, Chinese source text</td><td class="n">$49.99</td><td>Specialty teaching</td></tr>
+        <tr><td class="n">Fu Qingzhu's Nüke</td><td><a href='https://meridianherb.gumroad.com/l/fuqingzhu-nuke-gynecology-study-set'>142-page text + 16-page guide</a></td><td>Chinese text + English guide</td><td class="n">$9.99</td><td>Students & practitioners</td></tr>
+        <tr><td class="n">Fu Qingzhu's Nankē</td><td><a href='https://meridianherb.gumroad.com/l/fuqingzhu-nanke-internal-medicine-study-set'>102-page text + 16-page guide</a></td><td>Chinese text + English guide</td><td class="n">$9.99</td><td>Students & practitioners</td></tr>
+        <tr><td class="n">Peng Ziyi's Yuan Yundong</td><td><a href='https://meridianherb.gumroad.com/l/yuan-yundong-gu-zhongyi-study-set'>414-page text + 15-page guide</a></td><td>Chinese text + English guide</td><td class="n">$12.99</td><td>Students & practitioners</td></tr>
+        <tr><td class="n">Huang Yuanyu's Si Sheng Xin Yuan</td><td><a href='https://meridianherb.gumroad.com/l/si-sheng-xinyuan-study-set'>154-page text + 15-page guide</a></td><td>Chinese text + English guide</td><td class="n">$9.99</td><td>Students & practitioners</td></tr>
+        <tr><td class="n">Herbal Atlas Flashcards</td><td><a href='https://meridianherb.gumroad.com/l/herbal-flashcards-complete'>205 cards, three volumes</a></td><td>Chinese · pinyin · Latin</td><td class="n">$24.99</td><td>Memorising materia medica</td></tr>
+        <tr><td class="n">Meridian Clock & Acupoint Kit</td><td><a href='https://meridianherb.gumroad.com/l/meridian-clock-acupoint-kit'>Poster (7 sizes) + 108 cards + sheet</a></td><td>Bilingual</td><td class="n">$19.99</td><td>Students & clinic walls</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <!-- PRACTICE-PATH -->
 
